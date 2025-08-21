@@ -4,712 +4,1514 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel='stylesheet'
-        href='https://cdn-uicons.flaticon.com/3.0.0/uicons-regular-rounded/css/uicons-regular-rounded.css'>
-    <link rel='stylesheet'
-        href='https://cdn-uicons.flaticon.com/3.0.0/uicons-solid-straight/css/uicons-solid-straight.css'>
-    <link rel='stylesheet'
-        href='https://cdn-uicons.flaticon.com/3.0.0/uicons-thin-straight/css/uicons-thin-straight.css'>
+    <title>Haseeb Medico's - Premium Healthcare</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Mrs+Saint+Delafield&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap');
+
+        :root {
+            --primary: #6a0dad;
+            --secondary: #b169d1;
+            --accent: #872891;
+            --light: #f8f9fa;
+            --dark: #343a40;
+            --success: #28a745;
+            --info: #17a2b8;
+            --warning: #ffc107;
+            --danger: #dc3545;
+        }
 
         * {
-            box-sizing: border-box;
             margin: 0;
             padding: 0;
+            box-sizing: border-box;
         }
 
         html {
+            scroll-behavior: smooth;
             overflow-x: hidden;
         }
 
-
-        .navbar {
-            display: flex;
-            justify-content: space-between;
-            background-color: white;
-            padding: 0px 40px;
-            position: sticky;
-            top: 0;
-            z-index: 2;
-            background-size: cover;
+        body {
+            font-family: 'Montserrat', sans-serif;
+            line-height: 1.6;
+            color: var(--dark);
+            background-color: var(--light);
         }
 
-        .icons {
+        /* Preloader */
+        .preloader {
             position: fixed;
-            justify-content: space-between;
-            top: 40%;
-            right: 2%;
-            color: black;
-        }
-
-        .icons>div>i {
-            font-size: 2rem;
-        }
-
-        .displayimage {
-            position: relative;
+            top: 0;
+            left: 0;
             width: 100%;
-            height: 100vh;
-            padding: 0rem 0rem 5rem 0rem;
-        }
-
-        .displayimage>img {
-            width: 100%;
-            height: 100vh;
-        }
-
-        .middletext {
-            position: absolute;
-            top: 8%;
-            left: 1%;
-            font-family: "Mrs Saint Delafield", cursive;
-            font-size: 100px;
-            font-style: normal;
-        }
-
-        .middletext2 {
-            position: absolute;
-            top: 19%;
-            left: 3%;
-            font-size: 50px;
-            color: rgb(135, 8, 145);
-
-        }
-
-        .navchild {
+            height: 100%;
+            background-color: #fff;
             display: flex;
-            gap: 30px;
-            padding: 0px 20px 50px 0px;
-        }
-
-        .cards {
-            display: flex;
-            height: 70vh;
-            gap: 10px;
-            padding-top: 8rem;
             justify-content: center;
-        }
-
-        .card1>img {
-            width: 350px;
-            height: 300px;
-            border: 10px;
-            border-radius: 10%;
-
-        }
-
-        #im1:hover {
-            content: url("https://i.pinimg.com/1200x/07/ab/e0/07abe0444950a256cd31f978b9f58636.jpg");
-        }
-
-        #im2:hover {
-            content: url("https://i.pinimg.com/736x/6d/b0/12/6db012da6c2f885c3e67e6b69778fb4d.jpg");
-        }
-
-        #im3:hover {
-            content: url("https://i.pinimg.com/1200x/b8/c2/fe/b8c2fe7aa3072d5de1f88f791a50598d.jpg");
-        }
-
-        #im4:hover {
-            content: url("https://i.pinimg.com/736x/0f/05/16/0f05168bead86c87d731e0485cb67d32.jpg");
-        }
-
-        #im1,
-        #im2,
-        #im3,
-        #im4 {
-            transition: all 10s ease-in-out;
-            /* smoother & faster */
-        }
-
-        /* Specializations */
-        .mattersthemost {
-            margin-top: 4rem;
-            background-image: url("https://i.pinimg.com/1200x/b7/5e/f1/b75ef1e822b7e2e0a8ea18620117a81f.jpg");
-            background-size: cover;
-            background-position: center;
-            height: 100vh;
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            padding: 0rem 1rem;
-            color: #3c0e69;
-            font-size: 3rem;
-            font-weight: 600;
-            text-shadow: 0 0 10px #fff;
-            border-radius: 30px;
-            max-width: 80vw;
-            margin-left: auto;
-            margin-right: auto;
-            box-shadow: inset 0 0 50px #ba9eff88;
-        }
-
-        #el {
-            background-color: rgba(245, 245, 245, 0.85);
-            margin: 10rem 0rem 0rem 0rem;
-            padding: 1.5rem 1rem 1.5rem 1rem;
-            border-radius: 40px;
-            display: flex;
-            flex-direction: column;
-            gap: 1rem;
-            font-size: 1.8rem;
-            box-shadow: 0 5px 15px rgb(0 0 0 / 0.1);
-        }
-
-        .specializatios {
-            display: flex;
             align-items: center;
-            justify-content: center;
-            gap: 1rem;
-            font-weight: 700;
-            color: #6a0dad;
-            border: 2px solid #6a0dad;
-            padding: 1rem;
-            border-radius: 15px;
-            user-select: none;
-            transition: background-color 0.3s ease, color 0.3s ease;
+            z-index: 9999;
+            transition: opacity 0.5s ease, visibility 0.5s ease;
         }
 
-        .specializatios button {
-            background-color: #6a0dad;
-            border: none;
-            color: white;
-            font-size: 1.8rem;
-            padding: 0.6rem 1rem;
-            border-radius: 8px;
-            cursor: pointer;
-            transition: background-color 0.3s ease;
+        .preloader.hidden {
+            opacity: 0;
+            visibility: hidden;
         }
 
-        .specializatios button:hover,
-        .specializatios button:focus {
-            background-color: #872891;
-            outline: none;
-            box-shadow: 0 0 8px #872891bb;
+        .loader {
+            width: 50px;
+            height: 50px;
+            border: 5px solid #f3f3f3;
+            border-top: 5px solid var(--primary);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
         }
 
-        .doctors {
-            display: grid;
-            grid-template-columns: 1fr 1fr 1fr;
-            padding: 5rem;
-            gap: 2rem;
-            border: 10px;
-        }
-
-        .doctors>div>img {
-
-            width: 100%;
-            height: 500px;
-        }
-
-        .meetyourneeds {
-            background-image: url("https://i.pinimg.com/1200x/83/37/64/833764db90a71d1ee4ab268118bb5463.jpg");
-            background-repeat: no-repeat;
-            background-size: 100% 100%;
-            height: 100vh;
-            padding: 15rem 0rem 0rem 7rem;
-        }
-
-        .logo2nd>span {
-
-            font-family: "Mrs Saint Delafield", cursive;
-            color: white;
-            font-size: 67px;
-            justify-content: center;
-            padding: 0rem 0rem 0rem 31rem;
-        }
-
-        .logo2nd>div {
-            font-family: 'Times New Roman', Times, serif;
-            color: white;
-            font-size: 20px;
-            padding: 0rem 0rem 0rem 35rem;
-        }
-
-        .slider {
-            overflow: hidden;
-            width: 100%;
-            padding: 20px 0px 10rem 0px;
-        }
-
-        .slideimages {
-            display: flex;
-            width: calc(200px * 10);
-            animation: scroll 15s linear infinite;
-
-        }
-
-        .slideimages>img {
-            width: 250px;
-            height: 17rem;
-            margin-right: 20px;
-            border-radius: 12px;
-            object-fit: cover;
-        }
-
-        #contact {
-            max-width: 70vw;
-            background-image: url("https://i.pinimg.com/1200x/1f/ef/50/1fef508a64165a649b6bbc535bbd4c2d.jpg");
-            background-size: cover;
-            background-repeat: no-repeat;
-            border-radius: 30px;
-            padding: 2rem;
-            margin: 0 auto 4rem;
-            box-shadow: inset 0 0 40px #5126b0cc;
-        }
-
-        #contact>div:first-child {
-            color: white;
-            text-shadow: 0 0 8px #000000aa;
-            margin-bottom: 2rem;
-            user-select: none;
-        }
-
-        #contact h1 {
-            color: white;
-            font-size: 2.5rem;
-            margin-bottom: 0.8rem;
-        }
-
-        #contact h3 {
-            color: black;
-            font-weight: 400;
-            margin-bottom: 0.4rem;
-            font-size: 2rem;
-        }
-
-        form.inputboxes {
-            display: grid;
-            gap: 1.5rem;
-        }
-
-        form.inputboxes label {
-            font-weight: 600;
-            color: #41237b;
-        }
-
-        form.inputboxes input {
-            padding: 0.8rem 1rem;
-            border-radius: 8px;
-            border: 2px solid #ccc;
-            font-size: 1rem;
-            outline-offset: 2px;
-            outline-color: #b091de;
-            transition: border-color 0.3s ease, box-shadow 0.3s ease;
-            width: 100%;
-            box-sizing: border-box;
-        }
-
-        form.inputboxes input:focus {
-            border-color: #6a0dad;
-            box-shadow: 0 0 8px #6a0dadaa;
-        }
-
-        form.inputboxes button {
-            background-image: linear-gradient(to right, #6a0dad, #b169d1, #6a0dad);
-            color: white;
-            padding: 1rem 2rem;
-            border: none;
-            border-radius: 15px;
-            font-weight: 700;
-            font-size: 1.2rem;
-            text-transform: uppercase;
-            letter-spacing: 0.15em;
-            transition: background-position 0.4s ease;
-            background-size: 200% auto;
-            box-shadow: 0 0 15px #b169d1cc;
-            cursor: pointer;
-        }
-
-        form.inputboxes button:hover,
-        form.inputboxes button:focus {
-            background-position: right center;
-            box-shadow: 0 0 35px #872891bb;
-            outline: none;
-        }
-
-
-        .map {
-            padding: 10rem 0rem 0rem 0rem;
-        }
-
-
-
-        @keyframes scroll {
+        @keyframes spin {
             0% {
-                transform: translateX(0);
+                transform: rotate(0deg);
             }
 
             100% {
-                transform: translateX(-50%);
+                transform: rotate(360deg);
             }
         }
 
-        /* 📌 Default styles (laptops & desktops first) */
-        /* You already wrote most of this in your main CSS */
+        /* Navigation */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: white;
+            padding: 1rem 5%;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
 
+        .navbar.scrolled {
+            padding: 0.5rem 5%;
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+        }
 
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+        }
 
-        /* 📱 Mobile devices (up to 600px) */
-        @media (max-width: 600px) {
-            .navbar {
-                flex-direction: column;
-                align-items: center;
-                padding: 10px;
+        .logo i {
+            margin-right: 10px;
+            color: var(--accent);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-links li {
+            margin-left: 2rem;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            position: relative;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--primary);
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .hamburger {
+            display: none;
+            cursor: pointer;
+        }
+
+        .hamburger span {
+            display: block;
+            width: 25px;
+            height: 3px;
+            background-color: var(--dark);
+            margin: 5px 0;
+            transition: all 0.3s ease;
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            width: 100%;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .hero-image {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: -1;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(106, 13, 173, 0.7), rgba(177, 105, 209, 0.5));
+            z-index: -1;
+        }
+
+        .hero-content {
+            position: absolute;
+            top: 50%;
+            left: 10%;
+            transform: translateY(-50%);
+            color: white;
+            max-width: 600px;
+        }
+
+        .hero-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+            animation: fadeInUp 1s ease;
+        }
+
+        .hero-subtitle {
+            font-size: 1.5rem;
+            margin-bottom: 2rem;
+            font-weight: 300;
+            animation: fadeInUp 1s ease 0.2s;
+            animation-fill-mode: both;
+        }
+
+        .hero-btn {
+            display: inline-block;
+            padding: 0.8rem 2rem;
+            background-color: var(--primary);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            animation: fadeInUp 1s ease 0.4s;
+            animation-fill-mode: both;
+        }
+
+        .hero-btn:hover {
+            background-color: var(--accent);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
             }
 
-            .navchild {
-                flex-direction: column;
-                gap: 10px;
-                padding: 0;
-            }
-
-            .middletext {
-                font-size: 50px;
-                top: 5%;
-                left: 2%;
-            }
-
-            .middletext2 {
-                font-size: 20px;
-                top: 13%;
-                left: 5%;
-            }
-
-            .cards {
-                flex-direction: column;
-                align-items: center;
-                height: auto;
-                padding-top: 3rem;
-            }
-
-            .card1>img {
-                width: 90%;
-                height: auto;
-            }
-
-            .mattersthemost {
-                grid-template-columns: 1fr;
-                font-size: 2rem;
-                padding: 2rem 1rem;
-                text-align: center;
-            }
-
-            #el {
-                margin: 2rem auto;
-                padding: 1rem;
-                width: 90%;
-            }
-
-            .doctors {
-                grid-template-columns: 1fr;
-                padding: 2rem;
-            }
-
-            .doctors>div>img {
-                height: auto;
-            }
-
-            .meetyourneeds {
-                padding: 5rem 1rem;
-                text-align: center;
-            }
-
-            .logo2nd>span {
-                font-size: 40px;
-                padding: 0;
-            }
-
-            .logo2nd>div {
-                font-size: 16px;
-                padding: 0;
-            }
-
-            .slideimages>img {
-                width: 150px;
-                height: auto;
-            }
-
-            #contact {
-                grid-template-columns: 1fr;
-                width: 95%;
-                padding: 2rem;
-            }
-
-            .inputboxes input {
-                width: 100%;
-                padding: 15px 10px;
+            to {
+                opacity: 1;
+                transform: translateY(0);
             }
         }
 
-
-        /* 📱 Tablets (601px - 900px) */
-        @media (min-width: 601px) and (max-width: 900px) {
-            .navbar {
-                flex-direction: row;
-                justify-content: space-between;
-                padding: 10px 20px;
-            }
-
-            .middletext {
-                font-size: 70px;
-            }
-
-            .middletext2 {
-                font-size: 30px;
-            }
-
-            .cards {
-                flex-wrap: wrap;
-                justify-content: center;
-                gap: 15px;
-                height: auto;
-            }
-
-            .card1>img {
-                width: 45%;
-                height: auto;
-            }
-
-            .mattersthemost {
-                grid-template-columns: 1fr;
-                font-size: 2.5rem;
-                padding: 2rem;
-                text-align: center;
-            }
-
-            .doctors {
-                grid-template-columns: 1fr 1fr;
-                padding: 3rem;
-                gap: 1.5rem;
-            }
-
-            .meetyourneeds {
-                padding: 8rem 2rem;
-                text-align: center;
-            }
-
-            .logo2nd>span {
-                font-size: 55px;
-                padding: 0;
-            }
-
-            .logo2nd>div {
-                font-size: 18px;
-                padding: 0;
-            }
-
-            #contact {
-                grid-template-columns: 1fr;
-                width: 80%;
-                padding: 2rem;
-            }
-
-            .inputboxes input {
-                width: 100%;
-                padding: 20px 10px;
-            }
+        /* Floating Action Buttons */
+        .fab-container {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 999;
         }
 
+        .fab {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background-color: var(--primary);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.5rem;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-bottom: 15px;
+        }
 
-        /* 💻 Laptops / Desktops (901px and up) */
-        @media (min-width: 901px) {
-            .navbar {
-                flex-direction: row;
-                justify-content: space-between;
-                padding: 0px 40px;
-            }
+        .fab:hover {
+            background-color: var(--accent);
+            transform: scale(1.1);
+        }
 
-            .navchild {
-                flex-direction: row;
-                gap: 30px;
-            }
+        .fab-menu {
+            position: relative;
+        }
 
-            .cards {
-                flex-direction: row;
-            }
+        .fab-menu-items {
+            position: absolute;
+            bottom: 70px;
+            right: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+        }
 
-            .card1>img {
-                width: 350px;
-                height: 300px;
-            }
+        .fab-menu.active .fab-menu-items {
+            opacity: 1;
+            visibility: visible;
+        }
 
-            .mattersthemost {
-                grid-template-columns: 1fr 1fr;
+        .fab-menu-item {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: white;
+            color: var(--primary);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.2rem;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            margin-bottom: 15px;
+            transition: all 0.3s ease;
+        }
+
+        .fab-menu-item:hover {
+            background-color: var(--primary);
+            color: white;
+            transform: scale(1.1);
+        }
+
+        /* Services Section */
+        .services {
+            padding: 5rem 5%;
+            background-color: white;
+        }
+
+        .section-title {
+            text-align: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 3rem;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: var(--secondary);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card {
+            background-color: var(--light);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .service-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            transition: all 0.5s ease;
+        }
+
+        .service-card:hover .service-img {
+            transform: scale(1.1);
+        }
+
+        .service-content {
+            padding: 1.5rem;
+        }
+
+        .service-title {
+            font-size: 1.3rem;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .service-description {
+            color: #666;
+            margin-bottom: 1rem;
+        }
+
+        .service-btn {
+            display: inline-block;
+            padding: 0.5rem 1rem;
+            background-color: var(--primary);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+        }
+
+        .service-btn:hover {
+            background-color: var(--accent);
+        }
+
+        /* Specializations Section */
+        .specializations {
+            padding: 5rem 5%;
+            background-color: var(--light);
+        }
+
+        .specializations-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .specializations-content h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .specializations-content p {
+            font-size: 1.1rem;
+            color: #666;
+            margin-bottom: 2rem;
+        }
+
+        .specializations-list {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+        }
+
+        .specialization-item {
+            display: flex;
+            align-items: center;
+            background-color: white;
+            padding: 1rem;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+        }
+
+        .specialization-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .specialization-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: rgba(106, 13, 173, 0.1);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-right: 1rem;
+            color: var(--primary);
+            font-size: 1.5rem;
+        }
+
+        .specialization-info h4 {
+            font-size: 1.1rem;
+            color: var(--dark);
+            margin-bottom: 0.2rem;
+        }
+
+        .specialization-info p {
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        .specializations-image {
+            position: relative;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .specializations-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* Doctors Section */
+        .doctors {
+            padding: 5rem 5%;
+            background-color: white;
+        }
+
+        .doctors-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .doctor-card {
+            background-color: var(--light);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+        }
+
+        .doctor-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .doctor-img {
+            width: 100%;
+            height: 80vh;
+            object-fit: cover;
+        }
+
+        .doctor-info {
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .doctor-name {
+            font-size: 1.3rem;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .doctor-title {
+            color: var(--accent);
+            margin-bottom: 1rem;
+        }
+
+        .doctor-social {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+        }
+
+        .doctor-social a {
+            width: 40px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: rgba(106, 13, 173, 0.1);
+            color: var(--primary);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: all 0.3s ease;
+        }
+
+        .doctor-social a:hover {
+            background-color: var(--primary);
+            color: white;
+            transform: scale(1.1);
+        }
+
+        /* Testimonials Section */
+        .testimonials {
+            padding: 5rem 5%;
+            background-color: var(--light);
+        }
+
+        .testimonials-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .testimonial-slider {
+            position: relative;
+            overflow: hidden;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .testimonial-slide {
+            display: none;
+            padding: 3rem;
+            background-color: white;
+            text-align: center;
+        }
+
+        .testimonial-slide.active {
+            display: block;
+        }
+
+        .testimonial-text {
+            font-size: 1.2rem;
+            font-style: italic;
+            color: #555;
+            margin-bottom: 2rem;
+            position: relative;
+        }
+
+        .testimonial-text::before {
+            content: '"';
+            font-size: 4rem;
+            color: var(--primary);
+            position: absolute;
+            top: -20px;
+            left: -20px;
+            opacity: 0.2;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .author-img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-right: 1rem;
+        }
+
+        .author-info h4 {
+            font-size: 1.1rem;
+            color: var(--primary);
+            margin-bottom: 0.2rem;
+        }
+
+        .author-info p {
+            color: #666;
+        }
+
+        .testimonial-nav {
+            display: flex;
+            justify-content: center;
+            margin-top: 2rem;
+            gap: 1rem;
+        }
+
+        .nav-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: #ddd;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .nav-dot.active {
+            background-color: var(--primary);
+            transform: scale(1.2);
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 5rem 5%;
+            background-color: white;
+        }
+
+        .contact-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+        }
+
+        .contact-info h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .contact-info p {
+            font-size: 1.1rem;
+            color: #666;
+            margin-bottom: 2rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: rgba(106, 13, 173, 0.1);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-right: 1rem;
+            color: var(--primary);
+            font-size: 1.2rem;
+        }
+
+        .contact-text h4 {
+            font-size: 1.1rem;
+            color: var(--dark);
+            margin-bottom: 0.2rem;
+        }
+
+        .contact-text p {
+            color: #666;
+        }
+
+        .contact-form {
+            background-color: var(--light);
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--dark);
+            font-weight: 500;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-family: inherit;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(106, 13, 173, 0.1);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .form-btn {
+            display: inline-block;
+            padding: 0.8rem 2rem;
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .form-btn:hover {
+            background-color: var(--accent);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Map Section */
+        .map {
+            padding: 0;
+            height: 400px;
+        }
+
+        .map iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: var(--dark);
+            color: white;
+            padding: 3rem 5%;
+        }
+
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .footer-column h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1.5rem;
+            position: relative;
+        }
+
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 50px;
+            height: 2px;
+            background-color: var(--secondary);
+        }
+
+        .footer-column p {
+            color: #ccc;
+            margin-bottom: 1rem;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-links a {
+            color: #ccc;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--secondary);
+            padding-left: 5px;
+        }
+
+        .footer-social {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .footer-social a {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, 0.1);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: all 0.3s ease;
+        }
+
+        .footer-social a:hover {
+            background-color: var(--secondary);
+            transform: scale(1.1);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            margin-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #ccc;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .hero-title {
                 font-size: 3rem;
             }
 
-            .doctors {
-                grid-template-columns: 1fr 1fr 1fr;
-                padding: 5rem;
+            .specializations-container {
+                grid-template-columns: 1fr;
             }
 
-            #contact {
-                grid-template-columns: 1fr 1fr;
-                width: 70vw;
+            .contact-container {
+                grid-template-columns: 1fr;
             }
+        }
+
+        @media (max-width: 768px) {
+            .hamburger {
+                display: block;
+            }
+
+            .nav-links {
+                position: fixed;
+                top: 70px;
+                left: 0;
+                width: 100%;
+                background-color: white;
+                flex-direction: column;
+                align-items: center;
+                padding: 2rem 0;
+                box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+                transform: translateY(-150%);
+                transition: transform 0.3s ease;
+            }
+
+            .nav-links.active {
+                transform: translateY(0);
+            }
+
+            .nav-links li {
+                margin: 1rem 0;
+            }
+
+            .hero-content {
+                left: 5%;
+            }
+
+            .hero-title {
+                font-size: 2.5rem;
+            }
+
+            .specializations-list {
+                grid-template-columns: 1fr;
+            }
+
+            .fab-container {
+                bottom: 20px;
+                right: 20px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero-title {
+                font-size: 2rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1.2rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .services-grid,
+            .doctors-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-column {
+                margin-bottom: 2rem;
+            }
+        }
+
+        /* Notification */
+        .notification {
+            position: fixed;
+            top: 100px;
+            right: 20px;
+            background-color: white;
+            padding: 1rem 1.5rem;
+            border-radius: 5px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            border-left: 4px solid var(--success);
+            z-index: 1000;
+            transform: translateX(150%);
+            transition: transform 0.3s ease;
+        }
+
+        .notification.show {
+            transform: translateX(0);
+        }
+
+        .notification h4 {
+            color: var(--success);
+            margin-bottom: 0.5rem;
+        }
+
+        .notification p {
+            color: #666;
         }
     </style>
 </head>
 
 <body>
-    <div class="navbar">
-        <h1>Haseeb</h1>
-        <div class="navchild">
-            <h1> Home</h1>
-            <h1>About</h1>
-            <h1>Info</h1>
-            <h1>Login</h1>
-        </div>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="loader"></div>
     </div>
-    <div class="displayimage">
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="#" class="logo">
+            <i class="fas fa-heartbeat"></i>
+            Haseeb Medico's
+        </a>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#specializations">Specializations</a></li>
+            <li><a href="#doctors">Doctors</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
         <img src="https://images.unsplash.com/photo-1651760301007-5080dc7fc6a9?q=80&w=1205&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-            alt="">
-        <div class="middletext">
-            Haseeb Medico's </div>
-        <div class="middletext2">we care we cure</div>
+            alt="Medical Background" class="hero-image">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Premium Healthcare Services</h1>
+            <p class="hero-subtitle">We Care, We Cure - Your Health is Our Priority</p>
+            <a href="#services" class="hero-btn">Explore Services</a>
+        </div>
+    </section>
 
-    </div>
-    <div class="cards">
-        <div class="card1">
-            <img id="im1" src="https://i.pinimg.com/1200x/b4/f0/18/b4f018a97aa901277ec67478749837e2.jpg" alt="eye">
+    <!-- Floating Action Buttons -->
+    <div class="fab-container">
+        <div class="fab fab-menu">
+            <i class="fas fa-plus"></i>
+            <div class="fab-menu-items">
+                <a href="tel:+919701616543" class="fab-menu-item" title="Call Us">
+                    <i class="fas fa-phone"></i>
+                </a>
+                <a href="mailto:haseebmedicos@gmail.com" class="fab-menu-item" title="Email Us">
+                    <i class="fas fa-envelope"></i>
+                </a>
+                <a href="https://wa.me/919701616543" class="fab-menu-item" title="WhatsApp">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+            </div>
         </div>
-        <div class="card1">
-            <img id="im2" src="https://i.pinimg.com/736x/91/a7/07/91a70756b48e32de0a8a8d95180cf3ee.jpg" alt="">
+        <a href="#contact" class="fab" title="Contact Us">
+            <i class="fas fa-comment-dots"></i>
+        </a>
+    </div>
 
-        </div>
-        <div class="card1">
-            <img id="im3" src="https://i.pinimg.com/736x/65/2c/f2/652cf2bcfedb5f668869ec632465f83d.jpg" alt="heart">
-        </div>
-        <div class="card1">
-            <img id="im4" src="https://i.pinimg.com/736x/d8/5b/57/d85b579e3d5ff919f5afaa329cd9ef4a.jpg" alt="">
-        </div>
-    </div>
-    <div class="mattersthemost" aria-label="What matters the most message and specializations">
-        <div>What matters the most is your smile</div>
-        <div class="doctorspecializatios" aria-label="Specializations">
-            <div id="el">
-                <div class="specializatios">Ophthalmologist
-                    <button aria-label="Ophthalmologist specialty icon"><i class="fi fi-rr-eye"></i></button>
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <h2 class="section-title">Our Services</h2>
+        <div class="services-grid">
+            <div class="service-card" data-aos="fade-up">
+                <img src="https://i.pinimg.com/1200x/b4/f0/18/b4f018a97aa901277ec67478749837e2.jpg" alt="Eye Care"
+                    class="service-img">
+                <div class="service-content">
+                    <h3 class="service-title">Eye Care</h3>
+                    <p class="service-description">Comprehensive eye examinations and advanced treatments for all vision
+                        problems.</p>
+                    <a href="#" class="service-btn">Learn More</a>
                 </div>
-                <div class="specializatios">Dentist
-                    <button aria-label="Dentist specialty icon"><i class="fi fi-rr-tooth"></i></button>
+            </div>
+            <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                <img src="https://i.pinimg.com/736x/91/a7/07/91a70756b48e32de0a8a8d95180cf3ee.jpg" alt="Dental Care"
+                    class="service-img">
+                <div class="service-content">
+                    <h3 class="service-title">Dental Care</h3>
+                    <p class="service-description">Complete dental solutions from routine checkups to advanced
+                        procedures.</p>
+                    <a href="#" class="service-btn">Learn More</a>
                 </div>
-                <div class="specializatios">Cardiologist
-                    <button aria-label="Cardiologist specialty icon"><i class="fi fi-ts-anatomical-heart"></i></button>
+            </div>
+            <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                <img src="https://i.pinimg.com/736x/65/2c/f2/652cf2bcfedb5f668869ec632465f83d.jpg" alt="Cardiology"
+                    class="service-img">
+                <div class="service-content">
+                    <h3 class="service-title">Cardiology</h3>
+                    <p class="service-description">Expert heart care with advanced diagnostics and treatment options.
+                    </p>
+                    <a href="#" class="service-btn">Learn More</a>
                 </div>
-                <div class="specializatios">Nephrologist
-                    <button aria-label="Nephrologist specialty icon"><i class="fi fi-rr-kidneys"></i></button>
+            </div>
+            <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                <img src="https://i.pinimg.com/736x/d8/5b/57/d85b579e3d5ff919f5afaa329cd9ef4a.jpg" alt="Nephrology"
+                    class="service-img">
+                <div class="service-content">
+                    <h3 class="service-title">Nephrology</h3>
+                    <p class="service-description">Specialized kidney care with advanced dialysis and treatment options.
+                    </p>
+                    <a href="#" class="service-btn">Learn More</a>
                 </div>
             </div>
         </div>
-    </div>
-
-
-    <div class="icons">
-        <div><i class="fi fi-rr-layers"></i></div>
-        <div><i class="fi fi-rr-interrogation"></i></div>
-        <div><i class="fi fi-ss-settings"></i></div>
-        <div><i class="fi fi-ts-envelope"></i></div>
-    </div>
-    <div class="doctors">
-        <div data-aos="fade-right"><img src="haseebdoctor2.jpg" alt="doctor1">
-
-            <h3> Mohammad Haseeb</h3>
-        </div>
-        <div data-aos="fade-up">
-            <img src="https://plus.unsplash.com/premium_photo-1664475543697-229156438e1e?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8bGFkeSUyMGRvY3RvcnxlbnwwfHwwfHx8MA%3D%3D"
-                alt="">
-            <h3>Shaik Salma</h3>
-        </div>
-        <div data-aos="fade-left"><img src="https://i.pinimg.com/736x/b5/e9/d6/b5e9d6a4a3966294793ea168f87195c5.jpg"
-                alt="">
-            <h3>Robert Rutherfood</h3>
-        </div>
-    </div>
-
-    <div class="meetyourneeds">
-
-        <div class="logo2nd">
-            <span>Haseeb Medico'</span>
-            <div>we care we cure</div>
-        </div>
-    </div>
-    <div class="slider">
-        <div class="slideimages">
-            <img src="https://i.pinimg.com/1200x/aa/46/8e/aa468eede7f84d0f7cdefc4de31923b2.jpg" alt="">
-            <img src="https://i.pinimg.com/1200x/dd/58/b8/dd58b81f7d8392cecb97744e46dece2c.jpg" alt="">
-            <img src="https://i.pinimg.com/736x/bc/93/78/bc937812ee4a016f7f35344dcba6486f.jpg" alt="">
-            <img src="https://i.pinimg.com/1200x/3e/cc/ea/3eccea2be099b9efaacb5c06d4ca8c99.jpg" alt="">
-            <img src="https://i.pinimg.com/736x/56/37/d4/5637d493babf66662646a7b004f55c55.jpg" alt="">
-            <img src="https://i.pinimg.com/736x/09/75/d3/0975d39abe553517bf36861c77ddecab.jpg" alt="">
-            <img src="https://i.pinimg.com/1200x/c8/d3/d9/c8d3d9af1c86f949b5cb71b015537156.jpg" alt="">
-            <img src="https://i.pinimg.com/1200x/ec/40/90/ec4090d095c12903e96832731806c864.jpg" alt="">
-            <img src="https://i.pinimg.com/736x/b7/e4/5c/b7e45cd36844b22fafe632602eefea46.jpg" alt="">
-            <img src="https://i.pinimg.com/1200x/48/72/06/487206bd148ee1fbc538f7f175fc36e6.jpg" alt="">
-        </div>
-    </div>
-
-    <section id="contact" aria-labelledby="contact-header">
-        <h2 id="contact-header" class="visually-hidden"></h2>
-        <div>
-            <h1>Feel Free to contact us or</h1>
-            <h3>Fill our online contact form</h3>
-            <h3>email: haseebmedicos@gmail.com</h3>
-            <h3>contact: +91 9701616543</h3>
-        </div>
-        <form action="#" method="POST" class="inputboxes" aria-label="Contact form">
-            <!-- <label for="name">Your Name</label> -->
-            <input type="text" id="name" name="name" placeholder="Your Name" required />
-
-            <!-- <label for="phone">Enter your Number</label> -->
-            <input type="tel" id="phone" name="phone" placeholder="Enter your Number" required
-                pattern="[0-9+ ]{7,15}" />
-
-            <!-- <label for="email">Enter your email</label> -->
-            <input type="email" id="email" name="email" placeholder="Enter your email" required />
-
-            <!-- <label for="address">Enter your address</label> -->
-            <input type="text" id="address" name="address" placeholder="Enter your address" />
-
-            <!-- <label for="info">Any additional information</label> -->
-            <input type="text" id="info" name="info" placeholder="Any additional information" />
-
-            <button type="submit">Send</button>
-        </form>
     </section>
 
+    <!-- Specializations Section -->
+    <section id="specializations" class="specializations">
+        <h2 class="section-title">Our Specializations</h2>
+        <div class="specializations-container">
+            <div class="specializations-content" data-aos="fade-right">
+                <h2>What Matters The Most Is Your Smile</h2>
+                <p>At Haseeb Medico's, we specialize in providing comprehensive healthcare services with a focus on
+                    patient comfort and recovery.</p>
+                <div class="specializations-list">
+                    <div class="specialization-item">
+                        <div class="specialization-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <div class="specialization-info">
+                            <h4>Ophthalmology</h4>
+                            <p>Vision care specialists</p>
+                        </div>
+                    </div>
+                    <div class="specialization-item">
+                        <div class="specialization-icon">
+                            <i class="fas fa-tooth"></i>
+                        </div>
+                        <div class="specialization-info">
+                            <h4>Dentistry</h4>
+                            <p>Oral health experts</p>
+                        </div>
+                    </div>
+                    <div class="specialization-item">
+                        <div class="specialization-icon">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <div class="specialization-info">
+                            <h4>Cardiology</h4>
+                            <p>Heart care specialists</p>
+                        </div>
+                    </div>
+                    <div class="specialization-item">
+                        <div class="specialization-icon">
+                            <i class="fas fa-kidneys"></i>
+                        </div>
+                        <div class="specialization-info">
+                            <h4>Nephrology</h4>
+                            <p>Kidney disease experts</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="specializations-image" data-aos="fade-left">
+                <img src="https://i.pinimg.com/1200x/b7/5e/f1/b75ef1e822b7e2e0a8ea18620117a81f.jpg"
+                    alt="Specializations">
+            </div>
+        </div>
+    </section>
 
+    <!-- Doctors Section -->
+    <section id="doctors" class="doctors">
+        <h2 class="section-title">Our Expert Doctors</h2>
+        <div class="doctors-grid">
+            <div class="doctor-card" data-aos="fade-up">
+                <img src="haseebdoctor2.jpg"
+                    alt="Dr. Mohammad Haseeb" class="doctor-img">
+                <div class="doctor-info">
+                    <h3 class="doctor-name">Dr. Mohammad Haseeb</h3>
+                    <p class="doctor-title">Chief Medical Officer</p>
+                    <div class="doctor-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="doctor-card" data-aos="fade-up" data-aos-delay="100">
+                <img src="https://plus.unsplash.com/premium_photo-1664475543697-229156438e1e?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8bGFkeSUyMGRvY3RvcnxlbnwwfHwwfHx8MA%3D%3D"
+                    alt="Dr. Shaik Salma" class="doctor-img">
+                <div class="doctor-info">
+                    <h3 class="doctor-name">Dr. Shaik Salma</h3>
+                    <p class="doctor-title">Senior Cardiologist</p>
+                    <div class="doctor-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="doctor-card" data-aos="fade-up" data-aos-delay="200">
+                <img src="https://i.pinimg.com/736x/b5/e9/d6/b5e9d6a4a3966294793ea168f87195c5.jpg"
+                    alt="Dr. Robert Rutherford" class="doctor-img">
+                <div class="doctor-info">
+                    <h3 class="doctor-name">Dr. Robert Rutherford</h3>
+                    <p class="doctor-title">Ophthalmology Specialist</p>
+                    <div class="doctor-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <h2 class="section-title">Patient Testimonials</h2>
+        <div class="testimonials-container">
+            <div class="testimonial-slider">
+                <div class="testimonial-slide active">
+                    <p class="testimonial-text">The care I received at Haseeb Medico's was exceptional. The doctors were
+                        knowledgeable and the staff was incredibly supportive throughout my treatment.</p>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sarah Johnson"
+                            class="author-img">
+                        <div class="author-info">
+                            <h4>Sarah Johnson</h4>
+                            <p>Cardiology Patient</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <p class="testimonial-text">I had a wonderful experience with the dental team. They made me feel
+                        comfortable and explained every step of the procedure clearly.</p>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Michael Chen" class="author-img">
+                        <div class="author-info">
+                            <h4>Michael Chen</h4>
+                            <p>Dental Patient</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <p class="testimonial-text">The eye care I received was top-notch. The doctors used the latest
+                        technology and my vision has improved significantly.</p>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Emily Rodriguez"
+                            class="author-img">
+                        <div class="author-info">
+                            <h4>Emily Rodriguez</h4>
+                            <p>Ophthalmology Patient</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-nav">
+                <span class="nav-dot active" data-slide="0"></span>
+                <span class="nav-dot" data-slide="1"></span>
+                <span class="nav-dot" data-slide="2"></span>
+            </div>
+        </div>
+    </section>
 
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2 class="section-title">Contact Us</h2>
+        <div class="contact-container">
+            <div class="contact-info" data-aos="fade-right">
+                <h2>Get In Touch</h2>
+                <p>Have questions or need to schedule an appointment? Reach out to us using the contact information
+                    below or fill out the form.</p>
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="contact-text">
+                        <h4>Location</h4>
+                        <p>123 Healthcare Ave, Medical District, Hyderabad, India</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <div class="contact-text">
+                        <h4>Phone</h4>
+                        <p>+91 9701616543</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="contact-text">
+                        <h4>Email</h4>
+                        <p>haseebmedicos@gmail.com</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="contact-text">
+                        <h4>Working Hours</h4>
+                        <p>Mon-Fri: 9:00 AM - 8:00 PM<br>Sat-Sun: 10:00 AM - 4:00 PM</p>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form" data-aos="fade-left">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Your Phone</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+                    <button type="submit" class="form-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
 
-
-
-
-    <div class="map">
+    <!-- Map Section -->
+    <section class="map">
         <iframe
             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3805.3258403715868!2d78.40399737484589!3d17.49195238341321!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb917a0185969f%3A0xba8386b26235625e!2sAlladi%20Cloud%20Training!5e0!3m2!1sen!2sin!4v1755533860346!5m2!1sen!2sin"
-            width="100%" height="500" style="border:0;" allowfullscreen="" loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade"></iframe>
+            allowfullscreen="" loading="lazy"></iframe>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>Haseeb Medico's</h3>
+                <p>Providing premium healthcare services with compassion and excellence since 2010.</p>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#specializations">Specializations</a></li>
+                    <li><a href="#doctors">Doctors</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Our Services</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Eye Care</a></li>
+                    <li><a href="#">Dental Care</a></li>
+                    <li><a href="#">Cardiology</a></li>
+                    <li><a href="#">Nephrology</a></li>
+                    <li><a href="#">Emergency Care</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Newsletter</h3>
+                <p>Subscribe to our newsletter for health tips and updates.</p>
+                <form id="newsletterForm">
+                    <div class="form-group">
+                        <input type="email" placeholder="Your email address" required>
+                    </div>
+                    <button type="submit" class="form-btn">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 Haseeb Medico's. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Notification -->
+    <div class="notification" id="notification">
+        <h4>Success!</h4>
+        <p>Your message has been sent successfully.</p>
     </div>
-
-
-
-
-
-
-
-
-
 
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>
-        AOS.init();
-    </script>
+        // Initialize AOS
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
 
+        // Preloader
+        window.addEventListener('load', () => {
+            const preloader = document.querySelector('.preloader');
+            preloader.classList.add('hidden');
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile menu toggle
+        const hamburger = document.querySelector('.hamburger');
+        const navLinks = document.querySelector('.nav-links');
+
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            hamburger.classList.toggle('active');
+        });
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                hamburger.classList.remove('active');
+            });
+        });
+
+        // FAB menu toggle
+        const fabMenu = document.querySelector('.fab-menu');
+        fabMenu.addEventListener('click', () => {
+            fabMenu.classList.toggle('active');
+        });
+
+        // Testimonial slider
+        const slides = document.querySelectorAll('.testimonial-slide');
+        const dots = document.querySelectorAll('.nav-dot');
+        let currentSlide = 0;
+
+        function showSlide(index) {
+            slides.forEach(slide => slide.classList.remove('active'));
+            dots.forEach(dot => dot.classList.remove('active'));
+
+            slides[index].classList.add('active');
+            dots[index].classList.add('active');
+            currentSlide = index;
+        }
+
+        dots.forEach((dot, index) => {
+            dot.addEventListener('click', () => {
+                showSlide(index);
+            });
+        });
+
+        // Auto-rotate testimonials
+        setInterval(() => {
+            currentSlide = (currentSlide + 1) % slides.length;
+            showSlide(currentSlide);
+        }, 5000);
+
+        // Contact form submission
+        document.getElementById('contactForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            // Get form values
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('phone').value;
+            const message = document.getElementById('message').value;
+
+            // Here you would normally send the data to a server
+            // For demo purposes, we'll just show a notification
+
+            // Show notification
+            const notification = document.getElementById('notification');
+            notification.classList.add('show');
+
+            // Reset form
+            this.reset();
+
+            // Hide notification after 5 seconds
+            setTimeout(() => {
+                notification.classList.remove('show');
+            }, 5000);
+        });
+
+        // Newsletter form submission
+        document.getElementById('newsletterForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            // Get form value
+            const email = this.querySelector('input[type="email"]').value;
+
+            // Here you would normally send the data to a server
+            // For demo purposes, we'll just show a notification
+
+            // Show notification
+            const notification = document.getElementById('notification');
+            notification.querySelector('h4').textContent = 'Subscribed!';
+            notification.querySelector('p').textContent = 'You have successfully subscribed to our newsletter.';
+            notification.classList.add('show');
+
+            // Reset form
+            this.reset();
+
+            // Hide notification after 5 seconds
+            setTimeout(() => {
+                notification.classList.remove('show');
+                notification.querySelector('h4').textContent = 'Success!';
+                notification.querySelector('p').textContent = 'Your message has been sent successfully.';
+            }, 5000);
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    window.scrollTo({
+                        top: target.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
 </body>
 
 </html>
